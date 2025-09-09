@@ -1,0 +1,111 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "test@example.com",
+      "password": "password"
+    }
+  ],
+  "articles": [
+    {
+      "id": "1",
+      "title": "Getting Started with React",
+      "body": "React is a powerful JavaScript library for building user interfaces. In this article, we'll explore the basics of React components, state management, and lifecycle methods.."
+    },
+    {
+      "id": "2",
+      "title": "Understanding TypeScript",
+      "body": "TypeScript brings static typing to JavaScript, making your code more robust and maintainable. Learn about interfaces, types, and generics in this comprehensive guide.."
+    },
+    {
+      "id": "3",
+      "title": "Modern CSS Techniques",
+      "body": "Discover the latest CSS features including Grid, Flexbox, custom properties, and container queries. These techniques will revolutionize your web layouts."
+    },
+    {
+      "id": "4",
+      "title": "Node.js Best Practices",
+      "body": "Learn essential Node.js patterns and practices for building scalable server-side applications. From error handling to performance optimization."
+    },
+    {
+      "id": "5",
+      "title": "Database Design Fundamentals",
+      "body": "Understanding database design principles is crucial for building efficient applications. Explore normalization, indexing, and query optimization strategies."
+    },
+    {
+      "id": "6",
+      "title": "API Development with Express",
+      "body": "Build robust RESTful APIs using Express.js. Learn about middleware, routing, authentication, and error handling in modern web applications."
+    },
+    {
+      "id": "7",
+      "title": "Frontend State Management",
+      "body": "Managing state in complex frontend applications can be challenging. Compare Redux, Zustand, and Context API for different use cases."
+    },
+    {
+      "id": "8",
+      "title": "Testing React Applications",
+      "body": "Comprehensive testing strategies for React applications. Learn about unit testing, integration testing, and end-to-end testing with Jest and Cypress."
+    },
+    {
+      "id": "9",
+      "title": "Web Performance Optimization",
+      "body": "Optimize your web applications for better performance. Explore techniques like code splitting, lazy loading, and caching strategies."
+    },
+    {
+      "id": "10",
+      "title": "Docker for Developers",
+      "body": "Containerize your applications with Docker. Learn about Dockerfiles, docker-compose, and best practices for development and deployment."
+    },
+    {
+      "id": "11",
+      "title": "GraphQL vs REST",
+      "body": "Compare GraphQL and REST APIs to understand when to use each approach. Explore the benefits and trade-offs of both technologies."
+    },
+    {
+      "id": "12",
+      "title": "Microservices Architecture",
+      "body": "Design scalable applications using microservices architecture. Learn about service communication, data consistency, and deployment strategies."
+    },
+    {
+      "id": "13",
+      "title": "Security Best Practices",
+      "body": "Protect your applications from common security vulnerabilities. Learn about authentication, authorization, and data protection techniques."
+    },
+    {
+      "id": "14",
+      "title": "Progressive Web Apps",
+      "body": "Build Progressive Web Apps that work offline and provide native app-like experiences. Explore service workers and web app manifests."
+    },
+    {
+      "id": "15",
+      "title": "Machine Learning with JavaScript",
+      "body": "Explore machine learning capabilities in JavaScript using TensorFlow.js. Build intelligent applications without leaving the web ecosystem."
+    },
+    {
+      "id": "16",
+      "title": "Cloud Computing Basics",
+      "body": "Understand cloud computing concepts and services. Learn about AWS, Azure, and Google Cloud Platform for modern application deployment."
+    },
+    {
+      "id": "17",
+      "title": "DevOps Fundamentals",
+      "body": "Bridge the gap between development and operations. Learn about CI/CD pipelines, infrastructure as code, and monitoring strategies."
+    },
+    {
+      "id": "18",
+      "title": "Mobile App Development",
+      "body": "Build cross-platform mobile applications using React Native. Learn about navigation, state management, and native module integration."
+    },
+    {
+      "id": "19",
+      "title": "WebAssembly Introduction",
+      "body": "Run high-performance code in the browser with WebAssembly. Explore use cases and integration with JavaScript applications."
+    },
+    {
+      "id": "20",
+      "title": "Blockchain Development",
+      "body": "Introduction to blockchain technology and smart contract development. Learn about Ethereum, Solidity, and decentralized applications."
+    }
+  ]
+}
